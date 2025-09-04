@@ -1,0 +1,9 @@
+# Arquivos de ambiente
+.env
+
+# Pasta do ambiente virtual
+venv/
+__pycache__/
+
+# Arquivos do sistema
+.DS_Store

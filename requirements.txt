@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+pymongo
+python-dotenv
+certifi
+redis
+neo4j
+graphdatascience
